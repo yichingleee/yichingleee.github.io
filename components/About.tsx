@@ -1,54 +1,34 @@
-import React, { CSSProperties } from 'react';
+import React from 'react';
 
-const reveal = (delay: number): CSSProperties => ({ '--delay': `${delay}s` } as CSSProperties);
+const About: React.FC = () => (
+  <section id="about" className="content-section" aria-labelledby="about-title">
+    <div className="section-label">About</div>
+    <div className="section-body about-layout">
+      <div>
+        <h2 id="about-title">Clinical questions, computational methods.</h2>
+        <p className="large-copy">
+          My background spans medicine, computer science, and human-centered research. I am
+          interested in building AI systems that fit real clinical work and help people make
+          better decisions.
+        </p>
+      </div>
 
-const About: React.FC = () => {
-  return (
-    <>
-      <div className="section-head">
-        <span className="section-number">02</span>
+      <dl className="facts-list">
         <div>
-          <p className="section-kicker">Profile</p>
-          <h2 className="section-title">About</h2>
+          <dt>Now</dt>
+          <dd>Computer Science Ph.D., Georgia Tech</dd>
         </div>
-      </div>
-
-      <div className="about-grid">
-        <div className="about-text reveal" style={reveal(0.1)}>
-          <p>
-            I am a physician-researcher and Ph.D. candidate in Computer Science at Stanford,
-            building interactive intelligence for healthcare. My work blends human-centered
-            design with multimodal machine learning to create tools that clinicians can trust,
-            inspect, and adopt in practice.
-          </p>
-          <p>
-            I focus on interactive clinical systems, medical computer vision, and model
-            transparency. My projects span workflow studies, interface prototyping, and
-            evaluation in real-world clinical settings.
-          </p>
+        <div>
+          <dt>Education</dt>
+          <dd>M.D. and B.S. in Computer Science, National Taiwan University</dd>
         </div>
-
-        <div className="about-card reveal" style={reveal(0.2)}>
-          <div className="about-row">
-            <span className="about-label">Focus</span>
-            <span>Interactive AI, Clinical Vision</span>
-          </div>
-          <div className="about-row">
-            <span className="about-label">Methods</span>
-            <span>HCI, Multimodal ML, Evaluation</span>
-          </div>
-          <div className="about-row">
-            <span className="about-label">Collaborate</span>
-            <span>Healthcare + ML Labs</span>
-          </div>
-          <div className="about-row">
-            <span className="about-label">Based</span>
-            <span>Stanford, CA</span>
-          </div>
+        <div>
+          <dt>Research interests</dt>
+          <dd>AI systems, healthcare AI, clinical decision support, and language-model agents</dd>
         </div>
-      </div>
-    </>
-  );
-};
+      </dl>
+    </div>
+  </section>
+);
 
 export default About;

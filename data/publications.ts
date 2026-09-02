@@ -2,32 +2,27 @@ import { Publication } from '../types';
 
 export const publications: Publication[] = [
   {
-    id: 'p1',
-    title: 'Visually Explaining Transformer Attention',
-    authors: ['Yi-Ching Lee', 'Sarah Jones', 'David Lee'],
-    venue: 'CHI 2023',
-    year: 2023,
-    abstract: 'We present a novel visualization technique that aggregates attention heads to reveal semantic clusters in large language models.',
-    pdfUrl: '#',
-    codeUrl: '#'
+    id: 'jtcvs-xr-localization-2026',
+    title: 'Extended reality-assisted localization of lung nodules in a hybrid operating room',
+    venue: 'JTCVS Techniques, article 102497',
+    year: 2026,
+    note: 'Prospective study of XR-guided localization for small pulmonary nodules.',
+    url: 'https://doi.org/10.1016/j.xjtc.2026.102497'
   },
   {
-    id: 'p2',
-    title: 'Direct Manipulation in Latent Space',
-    authors: ['Yi-Ching Lee', 'Michael Brown'],
-    venue: 'UIST 2022',
-    year: 2022,
-    abstract: 'A system allowing artists to control generative image models by directly manipulating features in the output image.',
-    pdfUrl: '#',
-    codeUrl: '#'
+    id: 'ejcts-opverse-2025',
+    title: 'Enhancing three-dimensional anatomical understanding in complex thoracic surgery',
+    venue: 'European Journal of Cardio-Thoracic Surgery, 67(4), ezaf069',
+    year: 2025,
+    note: 'Comparative study of OpVerse and Synapse 3D.',
+    url: 'https://doi.org/10.1093/ejcts/ezaf069'
   },
   {
-    id: 'p3',
-    title: 'Auditing Bias in Code Generation Models',
-    authors: ['Emily White', 'Yi-Ching Lee'],
-    venue: 'CSCW 2022',
-    year: 2022,
-    abstract: 'An empirical study on the propagation of gender stereotypes in automated code completion tools.',
-    pdfUrl: '#'
+    id: 'opverse-preprint-2025',
+    title: "Let's Talk in OpVerse: Collaborative Interaction for Understanding 3D Medical Visualization of Complex Surgical Anatomy",
+    venue: 'ResearchGate preprint',
+    year: 2025,
+    note: 'A detailed account of collaborative interaction in OpVerse.',
+    url: 'https://doi.org/10.13140/RG.2.2.12883.23847'
   }
 ];

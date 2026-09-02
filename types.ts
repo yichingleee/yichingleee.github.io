@@ -1,34 +1,17 @@
 export interface Publication {
   id: string;
   title: string;
-  authors: string[];
   venue: string;
   year: number;
-  pdfUrl?: string;
-  codeUrl?: string;
-  abstract: string;
+  note: string;
+  url: string;
 }
 
 export interface Project {
   id: string;
   title: string;
+  kind: string;
   description: string;
-  tags: string[];
-  imageUrl: string;
-  link?: string;
-  github?: string;
-}
-
-export interface ChatMessage {
-  role: 'user' | 'model';
-  text: string;
-  timestamp: Date;
-}
-
-export enum SectionId {
-  HOME = 'home',
-  ABOUT = 'about',
-  PUBLICATIONS = 'publications',
-  PROJECTS = 'projects',
-  CONTACT = 'contact'
+  contribution: string;
+  link: string;
 }

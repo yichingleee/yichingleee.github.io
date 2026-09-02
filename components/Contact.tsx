@@ -1,30 +1,23 @@
-import React, { CSSProperties } from 'react';
+import React from 'react';
 
-const reveal = (delay: number): CSSProperties => ({ '--delay': `${delay}s` } as CSSProperties);
-
-const Contact: React.FC = () => {
-  return (
-    <>
-      <div className="section-head">
-        <span className="section-number">05</span>
-        <div>
-          <p className="section-kicker">Connect</p>
-          <h2 className="section-title">Work Together</h2>
-        </div>
+const Contact: React.FC = () => (
+  <section id="contact" className="content-section contact-section" aria-labelledby="contact-title">
+    <div className="section-label">Contact</div>
+    <div className="section-body">
+      <h2 id="contact-title">Let’s talk.</h2>
+      <p className="large-copy contact-copy">
+        I welcome conversations about AI systems, healthcare research, and clinical tools.
+      </p>
+      <a className="email-link" href="mailto:ylee3049@gatech.edu">
+        ylee3049@gatech.edu
+      </a>
+      <div className="profile-links" aria-label="External profiles">
+        <a href="https://scholar.google.com/citations?user=rCJF0sAAAAAJ&amp;hl=en">Google Scholar</a>
+        <a href="https://github.com/yichingleee">GitHub</a>
+        <a href="https://www.linkedin.com/in/yi-ching-lee-9b219a284/">LinkedIn</a>
       </div>
-
-      <div className="contact-block reveal" style={reveal(0.1)}>
-        <h3 className="contact-title">Open to research collaborations and clinical pilots.</h3>
-        <p className="contact-text">
-          If you are building healthcare tools, exploring multimodal models, or evaluating
-          interactive clinical systems, I would love to compare notes and collaborate.
-        </p>
-        <a className="contact-email" href="mailto:jimmy890302@gmail.com">
-          jimmy890302@gmail.com
-        </a>
-      </div>
-    </>
-  );
-};
+    </div>
+  </section>
+);
 
 export default Contact;

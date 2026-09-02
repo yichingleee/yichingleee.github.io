@@ -1,26 +1,22 @@
 # yichingleee.github.io
 
-Personal portfolio website for Yi-Ching Lee, a CS PhD student researching interactive intelligence for healthcare.
+Personal academic website for Yi-Ching Lee, a Computer Science Ph.D. student at Georgia Tech working on AI systems for healthcare.
 
 Site URL: `https://yichingleee.github.io/`
 
 ## Stack
 
-- React 19 + TypeScript
+- React 19 and TypeScript
 - Vite 6
 - GitHub Pages via GitHub Actions
-
-## Design
-
-Brutalist modern aesthetic with monospace typography, hard edges, a monochromatic palette with electric blue accents, and a generative canvas backdrop of animated ribbon flows. See [`docs/DESIGN_CONCEPT.md`](docs/DESIGN_CONCEPT.md).
 
 ## Structure
 
 ```text
-components/     React section components
-data/           Static content
-assets/         Images
-docs/           Design documentation
+components/     Page sections
+data/           Publications and selected research
+assets/         Site images
+docs/           Design notes
 ```
 
 ## Development
@@ -34,14 +30,4 @@ npm run preview
 
 ## Deployment
 
-The Vite base path is inferred automatically from `GITHUB_REPOSITORY`:
-
-- `yichingleee/yichingleee.github.io` builds for `/`
-- any other repo builds for `/<repo-name>/`
-
-You can override this manually with `VITE_BASE_PATH=/custom-path/ npm run build`.
-
-## GitHub Pages
-
-This repository is the root GitHub Pages repository for the `yichingleee` account.
-The included workflow builds the Vite app and deploys it to `https://yichingleee.github.io/`.
+Pushes to `main` are built and deployed to the root GitHub Pages site. The Vite base path is inferred from `GITHUB_REPOSITORY` so the project can also be built from a non-root repository.
