@@ -1,6 +1,7 @@
 export interface Publication {
   id: string;
   title: string;
+  authors: string[];
   venue: string;
   year: number;
   note: string;
@@ -10,7 +11,6 @@ export interface Publication {
 export interface Project {
   id: string;
   title: string;
-  kind: string;
   description: string;
   contribution: string;
   link: string;

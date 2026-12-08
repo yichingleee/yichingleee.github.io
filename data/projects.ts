@@ -4,7 +4,6 @@ export const projects: Project[] = [
   {
     id: 'opverse',
     title: 'OpVerse',
-    kind: 'Virtual reality for surgical planning',
     description:
       'A collaborative VR system that helps surgical teams explore patient-specific 3D anatomy before complex thoracic procedures.',
     contribution:
